@@ -1,7 +1,7 @@
 
-Code-Bat
+##Code-Bat
 
-COMS 3009 - Software Design
+#COMS 3009 - Software Design
 
 This is Repo is for the Code Bat team, we are working on the following project
 
