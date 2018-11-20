@@ -1,11 +1,11 @@
-#Welcome to the Code-Bat wiki!
+# Welcome to the Code-Bat wiki!
 
 
-#Code-Bat
+# Code-Bat
 
-##COMS 3009 - Software Design
+## COMS 3009 - Software Design
 
-###This is Repo is for the Code Bat team, we are working on the following project
+### This is Repo is for the Code Bat team, we are working on the following project
 
 #Generating a GUI interface to the generation of Gantt Chart schedules in Batch Process Optimisation from GAMS/CPLEX deterministic solvers.
 
