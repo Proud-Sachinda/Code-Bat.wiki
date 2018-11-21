@@ -23,7 +23,7 @@ The project is for Software Design course at the University Of the Witwatersrand
 * Lenny Bokgoshi
 
 ## Goal of the project
-Researcher in the field of chemical engineering should be able to upload an excel file with results produced from GAMS and the program should be able to generate Gantt Chart using the excel sheet uploaded. The program should also be able to export the charts to PDF as well other formats.
+A researcher in the field of chemical engineering should be able to upload an excel file with results produced from GAMS and the program should be able to generate Gantt Chart using the excel sheet uploaded. The program should also be able to export the charts to PDF as well other formats.
 
 ![](https://github.com/Proud-Sachinda/Code-Bat/blob/master/images/download.png)
 ![](https://github.com/Proud-Sachinda/Code-Bat/blob/master/images/download%20(1).png)
