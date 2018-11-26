@@ -29,5 +29,5 @@ A researcher in the field of chemical engineering should be able to upload an ex
 ![](https://github.com/Proud-Sachinda/Code-Bat/blob/master/images/download%20(1).png)
 ![](https://github.com/Proud-Sachinda/Code-Bat/blob/master/images/download%20(2).png)
 ![](https://github.com/Proud-Sachinda/Code-Bat/blob/master/images/download%20(3).png)
-![](https://github.com/Proud-Sachinda/Code-Bat/blob/master/images/download%20(4).png)
-![](https://github.com/Proud-Sachinda/Code-Bat/blob/master/images/download%20(5).png)
+![](https://github.com/Proud-Sachinda/Code-Bat/blob/master/images/Deployment.png)
+![](https://github.com/Proud-Sachinda/Code-Bat/blob/master/images/activity.png)
